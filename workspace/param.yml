@@ -1,0 +1,37 @@
+ppo:
+  env_id: FullyAssociativeCache-ppo
+  # train_trace_path: 'data/bfs_train.vaddr'
+  # test_trace_path: 'data/bfs_test.vaddr'
+  train_trace_path: '../data/bc_train.vaddr'
+  test_trace_path: '../data/bc_test.vaddr'
+  # train_trace_path: 'data/sssp_train.vaddr'
+  # test_trace_path: 'data/sssp_test.vaddr'
+  # train_trace_path: 'data/cc_train.vaddr'
+  # test_trace_path: 'data/cc_test.vaddr'
+  # train_trace_path: 'data/astar_train.vaddr'
+  # test_trace_path: 'data/astar_test.vaddr'
+  # train_trace_path: 'data/pr_train.vaddr'
+  # test_trace_path: 'data/pr_test.vaddr'
+  capacity: 100
+  replay_memory_size: 10000
+  mini_batch_size: 128
+  discount_factor: 0.99
+  eps_init: 1
+  eps_decay: 0.99
+  eps_min: 0.05
+  q_target_sync: 10
+  # learning_rate: 0.001
+  # model_save_pth: 'model2/bfs_v3.pth'
+  # model_load_pth: 'model2/bfs_v1.pth'
+  model_save_pth: 'model/bc_v0.pth'
+  model_load_pth: 'model/bc_v0.pth'
+  # model_save_pth: 'model2/sssp_v1.pth'
+  # model_load_pth: 'model2/sssp_v1.pth'
+  # model_save_pth: 'model2/cc_v1.pth'
+  # model_load_pth: 'model2/cc_v1.pth'
+  # model_save_pth: 'model2/astar_v1.pth'
+  # model_load_pth: 'model2/astar_v1.pth'
+  # model_save_pth: 'model2/pr_v1.pth'
+  # model_load_pth: 'model2/pr_v1.pth'
+  model_dir: 'model/'
+  log_dir: 'log/'
